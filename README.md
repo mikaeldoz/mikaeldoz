@@ -6,11 +6,11 @@ I build practical software tools and explore how AI systems can be evaluated mor
 
 ## Featured projects
 
-| Project | What it demonstrates | Demo |
+| Project | What it demonstrates | Source |
 | --- | --- | --- |
-| **Response Review Lab** | A structured human-review rubric for scoring AI responses, recording evidence, and producing a portable evaluation record. | [Open demo](projects/response-review-lab/) |
-| **Prompt Comparison Bench** | A repeatable way to compare two model or prompt outputs against the same test case and keep a local history of evaluations. | [Open demo](projects/prompt-comparison-bench/) |
-| **Dataset Inspector** | JSON dataset validation for missing values, duplicate identifiers, and inconsistent field types — useful before annotation or analysis. | [Open demo](projects/dataset-inspector/) |
+| **Response Review Lab** | A structured human-review rubric for scoring AI responses, recording evidence, and producing a portable evaluation record. | [View source](projects/response-review-lab/index.html) |
+| **Prompt Comparison Bench** | A repeatable way to compare two model or prompt outputs against the same test case and keep a local history of evaluations. | [View source](projects/prompt-comparison-bench/index.html) |
+| **Dataset Inspector** | JSON dataset validation for missing values, duplicate identifiers, and inconsistent field types — useful before annotation or analysis. | [View source](projects/dataset-inspector/index.html) |
 
 All three are independent, browser-based demonstrations. They do not call an AI API, send user data to a server, or claim to determine truth automatically. Their purpose is to make the review process explicit and repeatable.
 
